@@ -2,8 +2,8 @@
 
 ### ⮚ SYSTEMS ONLINE. Olá, eu sou o **Walter Alves** ⚡
 
-Desenvolvedor **full-stack** (Laravel/Vue · Python/FastAPI) e **cientista de dados**, professor na **Infinity School** em Belo Horizonte.
-Gosto de construir sistemas que resolvem problemas reais: de um portal de quadrinhos em produção ao controle remoto dos computadores de uma escola inteira.
+Desenvolvedor **full-stack** (Laravel/Vue · Python/FastAPI) e **cientista de dados**, atualmente na **[Yppy Productions](https://yppy.com.br)**, onde desenvolvo o portal de quadrinhos da editora.
+Gosto de construir sistemas que resolvem problemas reais: de um portal em produção ao controle remoto dos computadores de uma escola inteira.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-walter--alves-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walter-alves-datascientist/)
 
